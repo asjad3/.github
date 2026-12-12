@@ -1,0 +1,2 @@
+# .github
+ImagineArt organization profile
